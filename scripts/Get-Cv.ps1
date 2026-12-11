@@ -73,7 +73,7 @@ function New-DccFrame {
 
 $Reset = New-DccFrame @(0x01, 0x00) @(0x00, 0x00, 0x00)
 
-# Acknowledgement: protocol.md, section 10.2.
+# Acknowledgement: protocol.md, section 9.5.
 function Test-DccAck {
     param([System.IO.Ports.SerialPort] $Serial, [byte] $Instruction, [int] $CvNumber, [byte] $Data)
 
