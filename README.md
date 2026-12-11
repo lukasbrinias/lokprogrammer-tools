@@ -24,7 +24,7 @@ ESU's software was not decompiled or disassembled.
 | --- | --- |
 | [`docs/protocol.md`](docs/protocol.md) | The protocol: everything needed to talk to the device |
 | [`docs/unknowns.md`](docs/unknowns.md) | What is sent without being understood, with what has been seen |
-| [`reference/Read-Cv.ps1`](reference/Read-Cv.ps1) | A readable PowerShell script that reads CVs on the programming track |
+| [`scripts/Read-Cv.ps1`](scripts/Read-Cv.ps1) | A readable PowerShell script that reads CVs on the programming track |
 | `tools/` | Practical tools, in progress |
 
 ## Tested with
@@ -44,7 +44,7 @@ Reports from other firmware versions and decoders are welcome.
 It needs PowerShell 7 and has been run on Windows. Close ESU's software first: only one program can hold the port.
 
 ```powershell
-./reference/Read-Cv.ps1 -Port COM7 -Cv 8, 7
+./scripts/Read-Cv.ps1 -Port COM7 -Cv 8, 7
 ```
 
 ## Contributing
